@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # HOMESERVICE (Community)
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# graduProjectSignUpAndLogin
+>>>>>>> 10d22ba3d49435f15889e00dece3a42c15fb1052
